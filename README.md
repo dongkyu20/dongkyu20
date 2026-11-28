@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=165&section=header&text=Dongkyu&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20AI%20%26%20Data%20%C2%B7%20Green%20Web%20%C2%B7%20Blockchain&descAlignY=62&descSize=16)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=165&section=header&text=Dongkyu&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20AI%2FData%20%C2%B7%20Green%20Web%20%C2%B7%20Blockchain&descAlignY=62&descSize=16)
 
 </div>
 
